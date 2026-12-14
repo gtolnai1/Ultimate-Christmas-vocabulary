@@ -1,0 +1,259 @@
+<!doctype html><html lang="hu"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Christmas • B1 angol</title>
+<style>
+#inner,.face{min-width:0;overflow-wrap:anywhere}select{font-size:16px!important}
+*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#153e37;font:17px/1.5 system-ui}main{max-width:810px;margin:auto;padding:16px}header{background:#104c42;color:white;border-radius:22px;padding:24px;background-image:radial-gradient(#ffffff30 1px,transparent 1px);background-size:27px 27px}svg{float:right;width:25%;max-height:110px}h1{font: bold clamp(33px,7vw,56px) Georgia;margin:6px 0}small{font-weight:bold;letter-spacing:2px;color:#ffda8b}nav,footer{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}button,select{font:inherit;font-weight:600;background:white;color:inherit;border:1px solid #d6ddd4;padding:10px;border-radius:12px;cursor:pointer}nav button,footer button{flex:auto;font-size:15px}.active,footer button:last-child{background:#a83240;color:white}select{width:100%}progress{width:100%;height:8px;accent-color:#ad3544}#card{width:100%;display:grid;background:none;border:none;padding:0;perspective:1200px}#inner{display:grid;transform-style:preserve-3d;transition:transform .55s}.flip{transform:rotateY(180deg)}.face{grid-area:1/1;backface-visibility:hidden;background:white;border-radius:22px;padding:25px 6%;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;box-shadow:0 6px 20px #163c3110}.face:last-child{transform:rotateY(180deg);background:#d9eee6}.face b{font: bold clamp(24px,4vw,36px)/1.2 Georgia;display:block;margin:20px auto}.face em{font-weight:400;display:block;margin-bottom:20px}.face i{font:600 14px system-ui;color:#983441}article{padding:18px;background:white;border-radius:16px;margin:12px 0}details{margin-top:10px;color:#84303b}summary{cursor:pointer}li{margin:12px 0}#counter{float:right}#info{margin-top:15px;font-size:14px}button:hover{border-color:#a83240}@media(prefers-reduced-motion:reduce){#inner{transition:none}}
+</style>
+<main><header><svg viewBox="0 0 160 120" aria-hidden="true"><path fill="#94c6af" d="M75 10L45 53H58L30 85H45L18 112H132L105 85H120L92 53H105Z"/><path fill="#ffda8b" d="M75 0L80 12L94 13L83 22L86 35L75 28L64 35L67 22L56 13L70 12Z"/><g fill="#be3f4e"><circle cx="69" cy="50" r="6"/><circle cx="92" cy="73" r="7"/><circle cx="56" cy="94" r="7"/></g><path stroke="white" fill="none" stroke-width="2" d="M52 56Q72 74 98 56M44 85Q70 108 105 85"/></svg><small>AN­GOL • B1</small><h1>Christmas</h1>Karácsony angolul</header>
+<nav></nav><section><select aria-label="Témakör"></select><div id="info"><strong id="counter"></strong><span id="topic" lang="en"></span></div><progress></progress>
+<button id="card"><span id="inner"></span></button><footer><button id="prev">← Előző</button><button id="mix">Keverés</button><button id="next">Következő →</button></footer></section><div id="extra"></div></main>
+<script>
+const data=`
+#Karácsonyi készülődés|Getting ready for Christmas
+készülődik a karácsonyra|get ready for Christmas|December elején kezdünk készülődni a karácsonyra.|We start getting ready for Christmas in early December.
+elvégzi a karácsonyi bevásárlást|do the Christmas shopping|A szüleim együtt végzik a karácsonyi bevásárlást.|My parents do the Christmas shopping together.
+karácsonyi kívánságlistát készít|make a Christmas wish list|A húgom mindig készít karácsonyi kívánságlistát.|My little sister always makes a Christmas wish list.
+keresi a tökéletes ajándékot|look for the perfect present|A tökéletes ajándékot keresem anyukámnak.|I’m looking for the perfect present for my mum.
+ajándékokat vesz valakinek|buy presents for somebody|A legjobb barátaimnak is veszek ajándékokat.|I buy presents for my best friends too.
+becsomagolja az ajándékokat|wrap up presents|Szeretem becsomagolni a karácsonyi ajándékokat.|I enjoy wrapping up Christmas presents.
+karácsonyi üdvözlőlapokat küld|send Christmas cards|A nagyszüleim még mindig küldenek karácsonyi lapokat.|My grandparents still send Christmas cards.
+ellátogat egy karácsonyi vásárba|visit a Christmas market|Minden decemberben ellátogatunk egy karácsonyi vásárba.|We visit a Christmas market every December.
+számolja a karácsonyig hátralévő napokat|count down the days until Christmas|A gyerekek számolják a karácsonyig hátralévő napokat.|Children count down the days until Christmas.
+karácsonyi hangulatba kerül|get into the Christmas spirit|A karácsonyi dalok segítenek karácsonyi hangulatba kerülnöm.|Christmas songs help me get into the Christmas spirit.
+#Karácsonyi dekoráció|Christmas decorations
+felállítja a karácsonyfát|put up the Christmas tree|December 24-én állítjuk fel a karácsonyfát.|We put up the Christmas tree on 24 December.
+feldíszíti a karácsonyfát|decorate the Christmas tree|Együtt díszítjük fel a karácsonyfát.|We decorate the Christmas tree together.
+kirakja a karácsonyi díszeket|put up Christmas decorations|Az egész házban karácsonyi díszeket teszünk ki.|We put up Christmas decorations around the house.
+gömbdíszeket akaszt a fára|hang baubles on the tree|Az öcsém színes gömbdíszeket akaszt a fára.|My little brother hangs colourful baubles on the tree.
+csillagot tesz a fa tetejére|put a star on top of the tree|Apa csillagot tesz a fa tetejére.|Dad puts a star on top of the tree.
+felkapcsolja a fényfüzért|switch on the fairy lights|Este felkapcsoljuk a fényfüzért.|We switch on the fairy lights in the evening.
+meggyújt egy gyertyát|light a candle|Advent idején minden vasárnap meggyújtunk egy gyertyát.|We light a candle every Sunday during Advent.
+adventi koszorút készít|make an Advent wreath|Anya minden évben készít egy adventi koszorút.|Mum makes an Advent wreath every year.
+koszorút akaszt az ajtóra|hang a wreath on the door|Karácsonyi koszorút akasztunk a bejárati ajtóra.|We hang a Christmas wreath on the front door.
+lebontja a karácsonyfát|take down the Christmas tree|Januárban bontjuk le a karácsonyfát.|We take down the Christmas tree in January.
+karácsonyfa|Christmas tree
+gömbdísz|bauble
+fényfüzér|fairy lights
+csillogó girland|tinsel
+dísz|ornament
+gyertya|candle
+adventi naptár|Advent calendar
+adventi koszorú|Advent wreath
+karácsonyi ajándékzokni|Christmas stocking
+hópehely|snowflake
+fagyöngy|mistletoe
+magyal|holly
+fenyőtoboz|pine cone
+jegenyefenyő|fir tree
+csomagolópapír|wrapping paper
+szalag|ribbon
+ajándéktasak|gift bag
+masni|bow
+betlehem|nativity scene
+hógömb|snow globe
+#Karácsonyi hagyományok|Christmas traditions
+megünnepli a karácsonyt|celebrate Christmas|A családunkkal ünnepeljük a karácsonyt.|We celebrate Christmas with our family.
+valakivel tölti a karácsonyt|spend Christmas with somebody|A nagyszüleimmel töltöm a karácsonyt.|I spend Christmas with my grandparents.
+összejön a rokonokkal|get together with relatives|Karácsonykor összejövünk a rokonainkkal.|We get together with our relatives at Christmas.
+követi a családi hagyományokat|follow family traditions|Még mindig követünk néhány régi családi hagyományt.|We still follow some old family traditions.
+életben tart egy hagyományt|keep a tradition alive|A nagyszüleim szeretnék életben tartani ezt a hagyományt.|My grandparents want to keep this tradition alive.
+megajándékozzák egymást|exchange presents|Magyarországon sok családban szenteste ajándékozzák meg egymást.|In Hungary, many families exchange presents on Christmas Eve.
+karácsonyi énekeket énekel|sing Christmas carols|Néhány családban együtt énekelnek karácsonyi dalokat.|Some families sing Christmas carols together.
+részt vesz az éjféli misén|attend midnight Mass|A nagyszüleim minden évben részt vesznek az éjféli misén.|My grandparents attend midnight Mass every year.
+karácsonyi filmeket néz|watch Christmas films|Vacsora után gyakran nézünk karácsonyi filmeket.|We often watch Christmas films after dinner.
+társasjátékozik|play board games|Karácsony első napján általában társasjátékozunk.|We usually play board games on Christmas Day.
+meglátogatja a rokonokat|visit relatives|December 26-án meglátogatjuk a rokonainkat.|We visit our relatives on 26 December.
+fehér karácsonya van|have a white Christmas|Remélem, idén fehér karácsonyunk lesz.|I hope we’ll have a white Christmas this year.
+advent|Advent
+az ünnepi időszak|the festive season
+szenteste • december 24.|Christmas Eve
+karácsony első napja • december 25.|Christmas Day
+karácsony másnapja • december 26.|Boxing Day
+karácsonyi szünet|the Christmas holidays
+téli szünet|the winter break
+szilveszter|New Year’s Eve
+újév napja|New Year’s Day
+#Ajándékozás|Giving and receiving presents
+megajándékoz valakit|give somebody a present|Egy könyvet adtam a húgomnak karácsonyra.|I gave my little sister a book for Christmas.
+ajándékot kap|receive a present|Szép ajándékot kaptam a nagynénémtől.|I received a lovely present from my aunt.
+ajándékokat tesz a fa alá|put presents under the tree|A szüleim a fa alá teszik az ajándékokat.|My parents put the presents under the tree.
+kibontja az ajándékokat|open presents|Vacsora után bontjuk ki az ajándékainkat.|We open our presents after dinner.
+meglep valakit valamivel|surprise somebody with something|Saját készítésű ajándékkal leptem meg anyukámat.|I surprised my mum with a handmade gift.
+saját kezűleg készít ajándékot|make a handmade gift|Úgy döntöttem, hogy saját kezűleg készítek ajándékot a barátomnak.|I decided to make a handmade gift for my friend.
+pénzt költ ajándékokra|spend money on presents|Vannak, akik túl sok pénzt költenek ajándékokra.|Some people spend too much money on presents.
+gyűjt valamire|save up for something|Egy különleges karácsonyi ajándékra gyűjtöttem.|I saved up for a special Christmas present.
+örül egy ajándéknak|be pleased with a present|Nagyon örültem az új fejhallgatómnak.|I was really pleased with my new headphones.
+kap valamit karácsonyra|get something for Christmas|Mit kaptál tavaly karácsonyra?|What did you get for Christmas last year?
+ajándékutalványt ad valakinek|give somebody a gift voucher|A nagybátyám ajándékutalványt adott karácsonyra.|My uncle gave me a gift voucher for Christmas.
+megengedhet magának egy drága ajándékot|afford an expensive gift|Idén nem engedhetek meg magamnak drága ajándékot.|I can’t afford an expensive gift this year.
+#Karácsonyi ételek és italok|Christmas food and drinks
+halászlé|fish soup
+sült ponty|fried carp
+rántott hal|breaded fish
+töltött káposzta|stuffed cabbage
+burgonyasaláta|potato salad
+sült kacsa|roast duck
+pulykasült|roast turkey
+sült burgonya|roast potatoes
+burgonyapüré|mashed potatoes
+párolt zöldségek|steamed vegetables
+hússzaftból készült mártás|gravy
+vörösáfonya-szósz|cranberry sauce
+diós bejgli|walnut roll
+mákos bejgli|poppy seed roll
+mézeskalács|gingerbread
+karácsonyi aprósütemények|Christmas biscuits
+brit karácsonyi gyümölcspuding|Christmas pudding
+aszalt gyümölcsös brit karácsonyi kosárkák|mince pies
+szaloncukor (körülírással)|chocolate-covered Christmas sweets
+forró csokoládé|hot chocolate
+forralt bor|mulled wine
+fahéj|cinnamon
+szegfűszeg|cloves
+elkészíti a karácsonyi vacsorát|prepare Christmas dinner|A szüleim együtt készítik el a karácsonyi vacsorát.|My parents prepare Christmas dinner together.
+mézeskalácsot süt|bake gingerbread|Néhány nappal karácsony előtt mézeskalácsot sütünk.|We bake gingerbread a few days before Christmas.
+családi recept alapján készít valamit|follow a family recipe|A nagymamám mindig egy régi családi recept alapján süt-főz.|My grandmother always follows an old family recipe.
+megterít|lay the table|Segítek anyukámnak megteríteni.|I help my mum lay the table.
+ünnepi étkezésen vesz részt|have a festive meal|Az egész családdal együtt fogyasztjuk el az ünnepi ételt.|We have a festive meal with the whole family.
+hagyományos ételeket szolgál fel|serve traditional dishes|Hagyományos magyar ételeket szolgálunk fel.|We serve traditional Hungarian dishes.
+desszertként eszik valamit|have something for dessert|Desszertként diós bejglit eszünk.|We have walnut roll for dessert.
+túl sokat eszik|eat too much|Karácsonykor mindig túl sokat eszem.|I always eat too much at Christmas.
+leszedi az asztalt|clear the table|Vacsora után leszedjük az asztalt.|We clear the table after dinner.
+elmosogat|do the washing-up|Általában a bátyám mosogat el.|My older brother usually does the washing-up.
+#Karácsonyi hangulat és érzések|Christmas atmosphere and feelings
+nagyon várja a karácsonyt|look forward to Christmas|Mindig nagyon várom a karácsonyt.|I always look forward to Christmas.
+izgatottan vár valamit|feel excited about something|Izgatottan várom a karácsonyi szünetet.|I feel excited about the Christmas holidays.
+élvezi az ünnepi hangulatot|enjoy the festive atmosphere|Élvezem az ünnepi hangulatot a belvárosban.|I enjoy the festive atmosphere in the city centre.
+tartalmas időt tölt együtt|spend quality time together|A karácsony remek lehetőség arra, hogy tartalmas időt töltsünk együtt.|Christmas is a great opportunity to spend quality time together.
+elszakad az iskolai teendőktől|take a break from school|Végre egy kicsit elszakadhatok az iskolai teendőktől.|I can finally take a break from school.
+pihen és jól érzi magát|relax and have fun|Az ünnepek alatt pihenhetünk és jól érezhetjük magunkat.|We can relax and have fun during the holidays.
+összehozza az embereket|bring people together|A karácsony összehozza az embereket.|Christmas brings people together.
+boldog emlékeket idéz fel|bring back happy memories|Ez a karácsonyi dal boldog emlékeket idéz fel.|This Christmas song brings back happy memories.
+hálás valamiért|be grateful for something|Hálás vagyok a családommal töltött időért.|I’m grateful for the time I spend with my family.
+boldoggá tesz valakit|make somebody happy|Az ajándékozás boldoggá tesz.|Giving presents makes me happy.
+magányosnak érzi magát|feel lonely|Néhány idős ember magányosnak érzi magát karácsonykor.|Some elderly people feel lonely at Christmas.
+hiányzik neki valaki|miss somebody|Hiányoznak a nagyszüleim, amikor nem tudnak meglátogatni minket.|I miss my grandparents when they can’t visit us.
+#A karácsony valódi jelentése|The true meaning of Christmas
+segít a rászorulókon|help people in need|Karácsonykor segítenünk kellene a rászorulókon.|We should help people in need at Christmas.
+jótékony célra adományoz pénzt|donate money to charity|Egyes családok jótékony célra adományoznak pénzt.|Some families donate money to charity.
+élelmiszert gyűjt szegény családoknak|collect food for poor families|Az iskolánk élelmiszert gyűjt szegény családoknak.|Our school collects food for poor families.
+elajándékozza a régi játékait|give away old toys|Néha elajándékozom a régi játékaimat.|I sometimes give away my old toys.
+szeretetet és kedvességet mutat|show love and kindness|A karácsony a szeretet és a kedvesség kifejezésének időszaka.|Christmas is a time to show love and kindness.
+törődik másokkal|care about others|Fontos, hogy törődjünk másokkal.|It’s important to care about others.
+kevesebb pénzt költ|spend less money|Idén karácsonykor igyekszünk kevesebb pénzt költeni.|We’re trying to spend less money this Christmas.
+ételt pazarol|waste food|Az ünnepek alatt is igyekeznünk kellene elkerülni az ételpazarlást.|We should try not to waste food during the holidays.
+túlságosan elüzletiesedik|become too commercial|Szerintem a karácsony túlságosan elüzletiesedett.|I think Christmas has become too commercial.
+fontosabb az ajándékoknál|be more important than presents|Az együtt töltött idő fontosabb az ajándékoknál.|Spending time together is more important than presents.
+#Többszavas igék|Phrasal verbs
+felállít, kitesz|put up|Tegnap kitettük a díszeket.|We put up the decorations yesterday.
+leszed, lebont|take down|Januárban leszedjük a díszeket.|We take down the decorations in January.
+becsomagol|wrap up|Már becsomagoltam az ajándékodat.|I’ve already wrapped up your present.
+nagyon vár valamit|look forward to|Nagyon várom, hogy találkozzam az unokatestvéreimmel.|I’m looking forward to seeing my cousins.
+összejön|get together|A családunk minden karácsonykor összejön.|Our family gets together every Christmas.
+átjön valakihez|come over|Az unokatestvéreim átjönnek vacsorára.|My cousins are coming over for dinner.
+pénzt gyűjt|save up|Apukám ajándékára gyűjtök.|I’m saving up for a present for my dad.
+elajándékoz|give away|Elajándékozzuk azokat a ruhákat, amelyeket már nem hordunk.|We give away clothes we no longer wear.
+kifogy valamiből|run out of|Elfogyott a csomagolópapírunk.|We’ve run out of wrapping paper.
+elfogy, elkel|sell out|A legnépszerűbb játékok gyakran elfogynak karácsony előtt.|The most popular toys often sell out before Christmas.
+kiöltözik|dress up|A karácsonyi vacsorára általában kiöltözünk.|We usually dress up for Christmas dinner.
+sokáig fennmarad|stay up|Szenteste sokáig fennmaradtunk.|We stayed up late on Christmas Eve.
+kitakarít, rendet rak|clean up|Az ajándékok kibontása után rendet raktunk a nappaliban.|We cleaned up the living room after opening the presents.
+hosszabb idő után elbeszélget valakivel|catch up with|A karácsony jó alkalom arra, hogy hosszabb idő után elbeszélgessünk a rokonainkkal.|Christmas is a good time to catch up with relatives.
+felvidít, felvidul|cheer up|A karácsonyi zene mindig felvidít.|Christmas music always cheers me up.
+#Szóbeli témakifejtés|Useful expressions for speaking
+A családomban általában…|In my family, we usually…
+Az a hagyományunk, hogy…|We have a tradition of…
+Minden évben…|Every year, we…
+Általában …-ban/-ben kezdünk készülődni a karácsonyra.|We normally start preparing for Christmas in…
+Az egyik kedvenc hagyományunk…|One of our favourite traditions is…
+Szenteste általában…|On Christmas Eve, we usually…
+Miután kibontottuk az ajándékainkat…|After opening our presents, we…
+Mindig ügyelünk arra, hogy…|We always make sure that…
+Azt szeretem a legjobban a karácsonyban, hogy…|What I like most about Christmas is…
+A karácsonyban az a kedvencem, hogy…|My favourite part of Christmas is…
+Számomra a karácsony arról szól, hogy…|For me, Christmas is about…
+Véleményem szerint a karácsony…|In my opinion, Christmas is…
+A legjobb dolog a karácsonyban…|The best thing about Christmas is…
+Az egyetlen dolog, amit nem szeretek a karácsonyban…|The only thing I don’t like about Christmas is…
+Jobban szeretek ajándékot adni, mint kapni.|I prefer giving presents to receiving them.
+El sem tudom képzelni a karácsonyt … nélkül.|I can’t imagine Christmas without…
+A karácsony nem lenne ugyanolyan … nélkül.|Christmas wouldn’t be the same without…
+Nem számít, mennyire drága egy ajándék.|It doesn’t matter how expensive a present is.
+A szándék a fontos.|It’s the thought that counts.
+Amikor fiatalabb voltam, gyakran…|When I was younger, I used to…
+Emlékszem, hogy kaptam…|I remember getting…
+Tavaly karácsonykor…|Last Christmas, we…
+A legjobb ajándék, amit valaha kaptam…|The best present I’ve ever received was…
+A legemlékezetesebb karácsonyom az volt, amikor…|The most memorable Christmas I’ve ever had was when…
+Idén azt tervezzük, hogy…|This year, we’re planning to…
+Remélem, kapok majd…|I hope I’ll get…
+Nagyon szeretném a karácsonyt … tölteni.|I’d love to spend Christmas…
+Ha választhatnék, akkor…|If I could choose, I would…
+#Karácsonyi jókívánságok|Christmas greetings
+Boldog karácsonyt!|Merry Christmas!
+Boldog karácsonyt! (másik változat)|Happy Christmas!
+Boldog karácsonyt és boldog új évet!|Merry Christmas and a Happy New Year!
+Kellemes ünnepeket!|Happy holidays!
+Csodálatos karácsonyt kívánok!|Wishing you a wonderful Christmas!
+Legyen szép karácsonyod a családoddal!|Have a lovely Christmas with your family!
+Békés karácsonyt kívánok!|I wish you a peaceful Christmas.
+Remélem, minden karácsonyi kívánságod teljesül.|I hope all your Christmas wishes come true.
+Élvezd az ünnepi időszakot!|Enjoy the festive season!
+A legjobbakat kívánom az új évre!|Best wishes for the New Year!`.split('#').slice(1).map(s=>s.trim().split('\n').map(l=>l.split('|')))
+const $=s=>document.querySelector(s), sel=$('select'), deck=$('section'),out=$('#extra')
+const parts=`Christmas is one of my favourite holidays because I can <b>spend quality time with my family</b> and take a break from school.|A karácsony az egyik kedvenc ünnepem, mert tartalmas időt tölthetek a családommal, és egy kicsit elszakadhatok az iskolai teendőktől.
+We usually <b>start getting ready for Christmas</b> at the beginning of December. We visit a Christmas market, buy presents and decorate our home. My favourite activity is baking gingerbread with my mum. I also enjoy listening to Christmas songs because they help me <b>get into the Christmas spirit</b>.|Általában december elején kezdünk készülődni a karácsonyra. Ellátogatunk egy karácsonyi vásárba, ajándékokat veszünk és feldíszítjük az otthonunkat. A kedvenc elfoglaltságom a mézeskalácssütés anyukámmal. Karácsonyi dalokat is szeretek hallgatni, mert segítenek karácsonyi hangulatba kerülnöm.
+On Christmas Eve, we <b>put up the Christmas tree</b> and decorate it with colourful baubles and fairy lights. In the afternoon, I help my parents prepare Christmas dinner and lay the table.|Szenteste felállítjuk a karácsonyfát, és színes gömbdíszekkel és fényfüzérekkel díszítjük fel. Délután segítek a szüleimnek elkészíteni a karácsonyi vacsorát és megteríteni.
+We usually have fish soup, fried fish with potato salad and stuffed cabbage. For dessert, we have traditional Hungarian cakes, such as walnut and poppy seed rolls.|Általában halászlét, sült halat burgonyasalátával és töltött káposztát eszünk. Desszertként hagyományos magyar süteményeket, például diós és mákos bejglit fogyasztunk.
+After dinner, we <b>exchange presents</b> and spend the evening together. We often play board games or watch a Christmas film. On Christmas Day, we visit our grandparents and <b>get together with our relatives</b>.|Vacsora után megajándékozzuk egymást, és együtt töltjük az estét. Gyakran társasjátékozunk vagy megnézünk egy karácsonyi filmet. Karácsony első napján meglátogatjuk a nagyszüleinket, és összejövünk a rokonainkkal.
+When I was younger, I was mainly interested in presents. Nowadays, I prefer giving presents to receiving them because I enjoy <b>making other people happy</b>.|Amikor fiatalabb voltam, főleg az ajándékok érdekeltek. Manapság jobban szeretek ajándékot adni, mint kapni, mert szeretek másokat boldoggá tenni.
+In my opinion, Christmas has become a little too commercial. Some people spend too much money on expensive gifts and forget about the true meaning of Christmas.|Véleményem szerint a karácsony egy kicsit túlságosan elüzletiesedett. Vannak, akik túl sok pénzt költenek drága ajándékokra, és megfeledkeznek a karácsony valódi jelentéséről.
+For me, Christmas is about love, kindness and being together. I think we should also remember to <b>help people in need</b>.|Számomra a karácsony a szeretetről, a kedvességről és az együttlétről szól. Úgy gondolom, arról sem szabad megfeledkeznünk, hogy segítsünk a rászorulókon.`
+const questions=`What is your favourite holiday and why?
+When do you start getting ready for Christmas?
+How do you decorate your home at Christmas?
+Who usually decorates the Christmas tree in your family?
+Do you enjoy Christmas shopping? Why or why not?
+How do you choose presents for your family and friends?
+Do you prefer giving or receiving presents? Why?
+How do you usually spend Christmas Eve?
+What traditional Christmas dishes do you eat?
+How do you help your parents prepare for Christmas?
+What do you usually do after Christmas dinner?
+What special Christmas traditions does your family have?
+What was the best Christmas present you have ever received?
+How did you celebrate Christmas when you were younger?
+How did you spend last Christmas?
+What are you planning to do this Christmas?
+Would you like to spend Christmas abroad? Why or why not?
+Do you think people spend too much money at Christmas?
+How can we help people in need during the festive season?
+What does Christmas mean to you?`
+const grammar=`at Christmas|We visit our grandparents at Christmas.|Karácsonykor meglátogatjuk a nagyszüleinket.
+on Christmas Eve|We open our presents on Christmas Eve.|Szenteste bontjuk ki az ajándékainkat.
+for Christmas|I got a new phone for Christmas.|Új telefont kaptam karácsonyra.
+before Christmas|We do the shopping before Christmas.|Karácsony előtt bevásárolunk.
+look forward to + -ing|I look forward to spending time with my family.|Nagyon várom, hogy időt tölthessek a családommal.
+enjoy + -ing|I enjoy buying presents.|Szeretek ajándékokat vásárolni.
+prefer + -ing + to + -ing|I prefer giving presents to receiving them.|Jobban szeretek ajándékot adni, mint kapni.
+spend time + -ing|We spend the evening playing board games.|Társasjátékozással töltjük az estét.
+used to + infinitive|I used to believe in Santa Claus.|Régebben hittem a Mikulásban.
+be going to + infinitive|We’re going to visit our relatives.|Meg fogjuk látogatni a rokonainkat.`
+function blocks(s){return s.split('\n').map(l=>{let a=l.split('|'),hu=a.pop();return '<article><div lang=en>'+a.join('<br>')+'</div><details><summary>Magyar fordítás</summary>'+hu+'</details></article>'}).join('')}
+const pages=['','<h2>How we celebrate Christmas in my family</h2>'+blocks(parts),'<article><ol lang=en><li>'+questions.split('\n').join('</li><li>')+'</li></ol></article>',blocks(grammar)]
+;['Kártyák','Mintafelelet','Kérdések','Nyelvtan'].forEach((t,i)=>{let b=document.createElement('button');b.textContent=t;$('nav').append(b);b.onclick=()=>{deck.hidden=!!i;out.innerHTML=pages[i];document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b))}})
+$('nav button').click()
+let a,n
+data.forEach((d,i)=>sel.add(new Option((i+1)+'. '+d[0][0]+' ('+(d.length-1)+')',i)))
+function show(i){
+n=(i+a.length)%a.length
+$('#counter').textContent=(n+1)+' / '+a.length
+$('progress').max=a.length;$('progress').value=n+1
+$('#card').innerHTML='<span id="inner">'+[0,1].map(j=>'<span class="face" aria-hidden="'+!!j+'"><i>'+(j?'EN • ANGOL':'HU • MAGYAR')+'</i><span lang="'+(j?'en':'hu')+'"><b>'+a[n][j]+'</b><em>'+(a[n][j+2]||'')+'</em></span><i>↻ '+(j?'Vissza a magyarhoz':'Kattints az angol megfelelőért')+'</i></span>').join('')+'</span>'
+}
+sel.onchange=()=>{a=data[sel.value].slice(1);$('#topic').textContent=data[sel.value][0][1];show(0)}
+sel.onchange()
+$('#card').onclick=()=>{let flipped=$('#inner').classList.toggle('flip');document.querySelectorAll('.face').forEach((x,i)=>x.setAttribute('aria-hidden',!!i!==flipped))}
+$('#prev').onclick=()=>show(n-1)
+$('#next').onclick=()=>show(n+1)
+$('#mix').onclick=()=>{for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}show(0)}
+</script></html>
